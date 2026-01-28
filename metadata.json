@@ -1,0 +1,5 @@
+{
+  "name": "Consulta de Infrações de Motocicletas e Similares",
+  "description": "Aplicativo tático para consulta de infrações de trânsito (Motocicletas) - Polícia Militar de São Paulo.",
+  "requestFramePermissions": []
+}
